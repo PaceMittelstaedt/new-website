@@ -2,20 +2,26 @@ project:
   type: website
 
 website:
-  title: "new-website"
+  title: "Pace Mittelstaedt"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: livestockjudging.qmd
+        text: Livestock Judging
+      - href: projects.qmd
+        text: Projects
 
 format:
   html:
     theme:
-      - cosmo
+      - united
       - brand
     css: styles.css
     toc: true
 
 editor: visual
+
+execute:
+  freeze: true
 
